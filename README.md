@@ -2,7 +2,7 @@
 
 The goal of `DataTidyACSSoma` is to provide easy, documented access to the ACS SOMALogic dataset.
 
-The processing is actually performed in `FredHutch/TuberculomicsCompendium`, but that package is at present restricted to Tuberculomics members and so we make available the `soma_data_tidy` dataset from there here for in-SATVI use.
+This package provides the `soma_data_tidy` dataset processed in `FredHutch/TuberculomicsCompendium`.
 
 ## Installation
 
