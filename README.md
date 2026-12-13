@@ -23,6 +23,8 @@ To install the current GitHub version, run `remotes::install_github("SATVILab/Da
 Run `help("data_tidy_soma", package = "DataTidyACSSoma")` for the variables
 and provenance. The processing scripts are in `data-raw/`.
 
+We thank the University of Cape Town, Mark Hatherill and Thomas J. Scriba for their contributions.
+
 This package and its bundled dataset are licensed under
 [Creative Commons Attribution 4.0 International](LICENSE.md).
 Credit the study authors and SATVILab, link to [the package](https://github.com/SATVILab/DataTidyACSSoma)
