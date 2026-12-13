@@ -11,3 +11,6 @@
 ^AGENTS\.md$
 ^\.agents$
 ^LICENSE\.md$
+
+# Keep analysis inputs, local profiles and generated reports out of package archives.
+^(?!DESCRIPTION$|NAMESPACE$|LICENSE$|LICENCE$|R$|man$|tests$|data$|inst$)[^/]+$

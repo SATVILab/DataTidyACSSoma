@@ -7,7 +7,9 @@
 \format{
 a \code{tbl_df} containing the following fields:
 \describe{
-\item{ProteinID}{SomaMer / aptamer measured.}
+\item{SubjectID}{Participant identifier.}
+\item{VisitType}{Visit label, including DI.}
+\item{Soma_ProteinID}{SomaMer / aptamer measured.}
 \item{Soma_Target}{Protein ID that has affinity for the aptamer / SomaMer.}
 \item{Soma_TargetFullName}{The name of the protein target.}
 \item{Soma_UniProt}{UniProt identifier for the protein.}
@@ -20,7 +22,7 @@ a \code{tbl_df} containing the following fields:
 }
 }
 \source{
-The data comes from ???.
+SATVI via FredHutch/TuberculomicsCompendium.
 }
 \description{
 The SOMAScan plasma proteomics data set for the ACS cohort.
@@ -38,7 +40,4 @@ using standard hybridization and calibration procedures." The relevant reference
 Scriba TJ, Penn-Nicholson A, Shankar S, Hraha T, Thompson EG, Sterling D, et al.
 Sequential inflammatory processes define human progression from M. tuberculosis infection to
 tuberculosis disease. PLoS Pathog. 2017;13: e1006687.
-}
-\seealso{
-\link{TuberculomicsCompendium}
 }

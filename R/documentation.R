@@ -17,7 +17,9 @@
 #'
 #' @format a \code{tbl_df} containing the following fields:
 #' \describe{
-#' \item{ProteinID}{SomaMer / aptamer measured.}
+#' \item{SubjectID}{Participant identifier.}
+#' \item{VisitType}{Visit label, including DI.}
+#' \item{Soma_ProteinID}{SomaMer / aptamer measured.}
 #' \item{Soma_Target}{Protein ID that has affinity for the aptamer / SomaMer.}
 #' \item{Soma_TargetFullName}{The name of the protein target.}
 #' \item{Soma_UniProt}{UniProt identifier for the protein.}
@@ -28,7 +30,5 @@
 #' \item{Soma_Matrix}{The sample type that was assayed. Here it's "Plasma".}
 #' \item{Soma_TransformedReadout}{The assay readout, transformed by the Box-Cox transform (y^lambda-1)/lambda with parameter lambda = -0.1818182}
 #' }
-#' @source The data comes from ???.
-#' @seealso
-#' \link{TuberculomicsCompendium}
+#' @source SATVI via FredHutch/TuberculomicsCompendium.
 NULL
