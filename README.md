@@ -1,28 +1,29 @@
 # DataTidyACSSoma
 
-The goal of `DataTidyACSSoma` is to provide easy, documented access to the ACS SOMALogic dataset.
-
-This package provides the `soma_data_tidy` dataset processed in `FredHutch/TuberculomicsCompendium`.
+The package provides `data_tidy_soma`, processed SOMAScan plasma proteomics
+measurements from the Adolescent Cohort Study (ACS). The data were prepared
+in `FredHutch/TuberculomicsCompendium`. See [Scriba et al. (2017)](https://doi.org/10.1371/journal.ppat.1006687)
+for the study and assay methods.
 
 ## Installation
 
-To install the latest version of `DataTidyACSSoma` from [GitHub](https://github.com/), run the following:
+Once the package appears in the [SATVILab R-universe](https://satvilab.r-universe.dev/packages),
+install it from R with the following command.
 
-``` r
-if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("SATVILab/DataTidyACSSoma")
+```r
+install.packages("DataTidyACSSoma", repos = c(
+  "https://satvilab.r-universe.dev", "https://cloud.r-project.org"
+))
 ```
 
-## Data sets
+To install the current GitHub version, run `remotes::install_github("SATVILab/DataTidyACSSoma")`.
 
-The following datasets is available:
+## Data and attribution
 
-|Dataset        |Description                |
-|:--------------|:--------------------------|
-|data_tidy_soma |Full ACS SOMALogic dataset |
+Run `help("data_tidy_soma", package = "DataTidyACSSoma")` for the variables
+and provenance. The processing scripts are in `data-raw/`.
 
-Use `?DataTidyACSSoma::<dataset_name>` to see documentation for the dataset.
-
-## Project structure
-
-The data are processed using `Rmd` files inside `data-raw/`.
+This package and its bundled dataset are licensed under
+[Creative Commons Attribution 4.0 International](LICENSE.md).
+Credit the study authors and SATVILab, link to [the package](https://github.com/SATVILab/DataTidyACSSoma)
+and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and indicate any changes.
