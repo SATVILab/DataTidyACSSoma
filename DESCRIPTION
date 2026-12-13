@@ -2,7 +2,8 @@ Package: DataTidyACSSoma
 Title: Provide ACS SOMALogic data
 Version: 0.0.0.9000
 Authors@R:
-    person("Miguel", "Rodo", email = "rdxmig002@myuct.ac.za", role = c("aut", "cre"))
+    person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2036-4878"))
 Description: Provides processed SOMAScan plasma proteomics measurements
     from the Adolescent Cohort Study (ACS), prepared in the
     FredHutch/TuberculomicsCompendium project.
