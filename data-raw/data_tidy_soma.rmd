@@ -17,7 +17,7 @@ if (!requireNamespace("usethis", quietly = TRUE)) {
 if (!dir.exists(dir_output)) dir.create(dir_output, recursive = TRUE)
 if (!file.exists(here::here("data/data_tidy_soma.rda"))) {
   if (!requireNamespace("TuberculomicsCompendium", quietly = TRUE)) {
-    stop("Email Miguel Rodo at rdxmig002@myuct.ac.za for the TuberculomicsCompendium package")
+    stop("Email Miguel Rodo at miguel.rodo@outlook.com for the TuberculomicsCompendium package")
   }
   data_tidy_soma <- TuberculomicsCompendium::soma_data_tidy |>
     tibble::as_tibble()
